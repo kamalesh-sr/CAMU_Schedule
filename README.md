@@ -1,7 +1,7 @@
 # Ex08 CAMU Schedule using Bootstrap
 ## Date:5/12/2026
-##Name:Kamalesh SR
-##reg no:
+## Name:Kamalesh SR
+## reg no:26009583
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
 
